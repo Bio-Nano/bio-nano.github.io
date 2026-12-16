@@ -338,6 +338,12 @@ a.tile:hover svg{color:var(--on-dark)}
 .news > li.news-wide{grid-template-columns:minmax(0,1fr)}
 .news > li.news-wide .media--evento{min-height:0;aspect-ratio:16/9}
 .news > li.news-wide .media--evento img{object-position:50% 40%}
+.media.media--prog{display:block;min-height:420px;background:#c3e0eb}
+.media.media--prog img{object-fit:contain;padding:12px}
+.sem{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:4px;background:var(--navy);align-self:stretch}
+.sem figure{margin:0;position:relative;min-height:220px}
+.sem img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.sem figcaption{position:absolute;left:0;right:0;bottom:0;padding:6px 10px;background:rgba(0,0,0,.6);color:#fff;font-size:.8rem;line-height:1.3}
 .premio{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);margin:0 26px 22px;border:2px solid var(--lime);border-radius:8px;overflow:hidden;background:color-mix(in srgb,var(--lime) 10%,var(--card))}
 .premio-foto img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:16/9}
 .premio-txt{min-width:0;padding:18px 20px;display:flex;flex-direction:column;justify-content:center;gap:6px}
@@ -427,11 +433,11 @@ a.tile:hover svg{color:var(--on-dark)}
     <div class="wrap">
       <h2 id="ultimas-t"><span>News</span> Últimas novedades</h2>
       <ul class="ult">
+        <li><a href="#n-curso-exactas"><span class="tag">Dictado de cursos</span><b>Curso de posgrado de nanotecnología en Exactas-UNRC</b></a></li>
+        <li><a href="#n-curso-fan"><span class="tag">Dictado de cursos</span><b>Clase en el 2.º Curso de Posgrado en Bio y Nanotecnología</b></a></li>
         <li><a href="#n-bbamem"><span class="tag">Publicaciones</span><b>Nuevo paper en <i>BBA – Biomembranes</i></b></a></li>
         <li><a href="#n-biopoli"><span class="tag">Congresos</span><b>BIOPOLI 2026: 5 pósters, una charla y mención especial</b></a></li>
         <li><a href="#n-coatings"><span class="tag">Publicaciones</span><b>Publicamos un review en <i>Coatings</i></b></a></li>
-        <li><a href="#n-micromachines"><span class="tag">Publicaciones</span><b>Publicamos en <i>Micromachines</i></b></a></li>
-        <li><a href="#n-radio"><span class="tag">Proyectos</span><b>Nanopartículas para agroinsumos: Córdoba Ciencia Productiva</b></a></li>
       </ul>
       <a class="ult-todas" href="#novedades">Ver todas las novedades</a>
     </div>
@@ -848,6 +854,29 @@ a.tile:hover svg{color:var(--on-dark)}
     <div class="wrap">
       <h2>Novedades <span class="en" lang="en">News</span></h2>
       <ul class="news">
+        <li id="n-curso-exactas">
+          <div class="sem">
+            <figure><img src="media/sem-lisa.webp" alt="Imagen de microscopía electrónica de barrido: bacterias con forma de bastón sobre una superficie lisa" width="420" height="360" loading="lazy"><figcaption>Bacterias sobre una superficie lisa</figcaption></figure>
+            <figure><img src="media/sem-micro.webp" alt="Imagen de microscopía electrónica de barrido: bacterias sobre una superficie microestructurada con surcos paralelos" width="420" height="360" loading="lazy"><figcaption>Bacterias sobre una superficie microestructurada</figcaption></figure>
+          </div>
+          <div class="news-txt">
+            <span class="tag">2026 · Dictado de cursos</span>
+            <h3>Curso de posgrado «Nanotecnología como herramienta aplicada a sistemas biológicos»</h3>
+            <p>Del 14 al 18 de diciembre se dictó este curso presencial de 40 horas (28 de teoría y 12 de laboratorio) en el Departamento de Biología Molecular de la Facultad de Ciencias Exactas, Físico-Químicas y Naturales de la UNRC. Diego Acevedo, del grupo, formó parte del equipo docente.</p>
+            <p>El curso recorrió la clasificación, la síntesis y las propiedades de los nanomateriales, la nanobiotecnología y la nanomedicina, las membranas biológicas, la terapia fototérmica, las superficies micro- y nanoestructuradas y la nanotoxicología. En los prácticos se sintetizaron nanopartículas y nanoclusters de plata, se evaluó su efecto sobre la viabilidad bacteriana y se estudió cómo distintas superficies afectan la viabilidad y la adhesión de <i>Pseudomonas aeruginosa</i>.</p>
+            <p class="news-dato">Posgrado FCEFQyN-UNRC · 14 al 18 de diciembre de 2026 · Presencial · 40 h</p>
+          </div>
+        </li>
+        <li id="n-curso-fan">
+          <a class="media media--prog" href="media/curso-bionano-programa.pdf" target="_blank" rel="noopener" aria-label="Ver el programa del curso (PDF)"><img src="media/curso-bionano-programa.webp" alt="Programa del 2.º Curso de Posgrado en Bio y Nanotecnología, Innovación con impacto productivo: clases del 2 al 16 de diciembre, entre ellas Nanobiotecnología aplicada al agro, del Dr. Diego Acevedo, el 14 de diciembre. Fundación Argentina de Nanotecnología, co-organiza la Universidad Nacional de Río Cuarto, colabora la Fundación Sadosky" width="800" height="1325" loading="lazy"></a>
+          <div class="news-txt">
+            <span class="tag">2026 · Dictado de cursos</span>
+            <h3>Clase en el 2.º Curso de Posgrado en Bio y Nanotecnología</h3>
+            <p>El 14 de diciembre, Diego Acevedo dictó la clase virtual «Nanobiotecnología aplicada al agro» en el 2.º Curso de Posgrado en Bio y Nanotecnología «Innovación con impacto productivo». El curso lo organizó la Fundación Argentina de Nanotecnología junto con la UNRC, con la colaboración de la Fundación Sadosky, y reunió clases sobre nanotecnología, biotecnología, ciencia de datos e inteligencia artificial, transferencia tecnológica y propiedad intelectual.</p>
+            <p class="news-dato">Fundación Argentina de Nanotecnología · UNRC · 14 de octubre al 16 de diciembre de 2026</p>
+            <div class="btns"><a class="btn" href="media/curso-bionano-programa.pdf" target="_blank" rel="noopener">Descargar el programa (PDF)</a></div>
+          </div>
+        </li>
         <li class="news-flyer" id="n-bbamem">
           <a class="media media--flyer media--mm" href="https://doi.org/10.1016/j.bbamem.2026.184595" target="_blank" rel="noopener" aria-label="Leer el artículo en BBA – Biomembranes"><img src="media/bbamem-banner.webp" alt="Resumen gráfico: membrana basal de Staphylococcus aureus, perturbación temprana a las 3 h con nanoclusters Ag-PAA y Ag-PMAA (más fluidez en el núcleo y más rigidez en la región interfacial) y remodelado de la membrana a las 18 h (cambios en la composición de ácidos grasos y reorganización lipídica)" width="1240" height="627" loading="lazy"></a>
           <div class="news-txt">
