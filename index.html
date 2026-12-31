@@ -343,6 +343,17 @@ a.tile:hover svg{color:var(--on-dark)}
 @media (min-width:760px){
   .news > li.news-reel{grid-template-columns:minmax(0,360px) minmax(0,1fr);align-items:center}
 }
+.news > li.news-frase{grid-template-columns:minmax(0,1fr);background:var(--navy);border-color:var(--navy);border-left:6px solid var(--lime);color:var(--on-dark);padding:clamp(26px,4vw,42px) clamp(22px,4vw,46px);gap:22px}
+.news-frase blockquote{margin:0}
+.news-frase figure{margin:0}
+.news-frase blockquote p{margin:0;color:var(--on-dark);font-family:var(--display);font-weight:700;font-size:clamp(1.5rem,3.6vw,2.2rem);line-height:1.2;text-wrap:balance}
+.news-frase blockquote p.orig{margin-top:10px;font-weight:400;font-style:italic;font-size:1.1rem;color:var(--on-dark-muted)}
+.news-frase figcaption{margin-top:10px;font-weight:700;color:var(--lime)}
+.news-fort{border-top:1px solid color-mix(in srgb,var(--on-dark) 22%,transparent);padding-top:20px}
+.news-fort h3{color:var(--on-dark);font-size:1.25rem;margin:0 0 8px}
+.news-fort h3 .en{color:var(--on-dark-muted);font-weight:400}
+.news-fort p{color:var(--on-dark-muted)}
+.news-fort strong{color:var(--on-dark)}
 .media.media--prog{display:block;min-height:420px;background:#c3e0eb}
 .media.media--prog img{object-fit:contain;padding:12px}
 .sem{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:4px;background:var(--navy);align-self:stretch}
@@ -869,6 +880,19 @@ a.tile:hover svg{color:var(--on-dark)}
             <p>Repasamos en 45 segundos las actividades del año: 9 publicaciones científicas, 6 trabajos en BIOPOLI 2026 con una mención especial, 4 pósters en Conectando Saberes, 2 cursos de posgrado y 5 proyectos en curso.</p>
             <p>También les damos la bienvenida a Analía Fochesato, nueva investigadora, y a José María Gómez Díaz, nuevo doctorando.</p>
             <p class="news-dato">Cierre de actividades 2026 · Video sin sonido</p>
+          </div>
+        </li>
+        <li class="news-frase" id="n-equipo">
+          <figure>
+            <blockquote>
+              <p>«Solos podemos hacer muy poco; juntos podemos hacer mucho.»</p>
+              <p class="orig" lang="en">“Alone we can do so little. Together we can do so much.”</p>
+            </blockquote>
+            <figcaption>Helen Keller</figcaption>
+          </figure>
+          <div class="news-fort">
+            <h3>Fortalezas de trabajar en equipo <span class="en" lang="en">Strengths of teamwork</span></h3>
+            <p>Sumamos miradas distintas, compartimos lo que sabemos y nos apoyamos para resolver problemas que nadie resolvería solo. <strong>En ciencia también se nota.</strong></p>
           </div>
         </li>
         <li class="news-flyer" id="n-bio4circ">
